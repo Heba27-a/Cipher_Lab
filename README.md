@@ -1,4 +1,4 @@
-# Cipher_Lab# – Cryptography Lab
+# Cipher_Lab – Cryptography Lab
 
 CipherLab is a desktop-based cryptography application developed using C# and Windows Forms. It provides an interactive environment for exploring classical encryption techniques and understanding how plaintext is transformed into ciphertext.
 
